@@ -7,8 +7,6 @@
 
 <p align="center">
   <a href="https://alithv.github.io"><strong>Portfolio</strong></a>
-  ·
-  <a href="https://www.linkedin.com/in/alitahvildari"><strong>LinkedIn</strong></a>
 </p>
 
 ---
@@ -67,11 +65,6 @@ An RDF knowledge graph modelling relationships between jobs, companies, industri
 
 - **MSc Computer Engineering** — University of Padua
   Thesis: *LLMs for Understanding and Preserving Historical Musical Codes: Evaluation and Benchmarking*
-- **BSc Computer Engineering** — Azad University Central Tehran Branch
-
-### Beyond the code
-
-I speak Persian natively, I'm learning Italian (A2/B1 and climbing), and I photograph Italy whenever I get the chance. 📷
 
 ---
 
