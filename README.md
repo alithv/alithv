@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Ali Tahvildari 👋</h1>
+<h1 align="center">Hi, I'm AliThv 👋</h1>
 
 <p align="center">
   <strong>Software Engineer · Industrial IoT · Real-Time Web Applications · LLM Evaluation</strong><br>
